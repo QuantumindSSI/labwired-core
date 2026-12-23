@@ -79,3 +79,5 @@ __pycache__/
 /docs/graveyard/
 /docs/measured-evidence/
 /docs/qa/
+config.bat
+node_modules
